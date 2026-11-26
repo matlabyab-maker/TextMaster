@@ -1,3 +1,4 @@
+```kotlin
 package com.textmaster.app
 
 import android.app.Activity
@@ -72,7 +73,7 @@ class MainActivity : Activity() {
         }
         val scroll = ScrollView(this).apply {
             isFillViewport = true
-            addView(editor, ScrollView.LayoutParams(-1, -2))
+            addView(editor, FrameLayout.LayoutParams(-1, -2))
         }
         page.addView(scroll, LinearLayout.LayoutParams(-1, 0, 1f))
         setContentView(page)
@@ -142,7 +143,7 @@ val supplementalEmoji = listOf(
     "🧑‍⚕️","🧑‍🍳","🧑‍🎓","🧑‍🏫","🧑‍💻","🧑‍🔧","🧑‍🚀","🧑‍🎨","🧑‍🚒","🧑‍✈️",
     "🐈‍⬛","🦬","🦣","🦫","🦥","🦦","🦨","🦡","🦤","🪿",
     "🪼","🪸","🪷","🪻","🪴","🪹","🪺","🪵","🪨","🪬",
-    "🫧","🪩","🪅","🪆","🪇","🪈","󠪉","󠪏","🪙","🪪"
+    "🫧","🪩","🪅","🪆","🪇","🪈","🪉","🪏","🪙","🪪"
 )
 
 فارسی + English + mixed text:
@@ -154,3 +155,4 @@ Skin tones: 👍 👍🏻 👍🏼 👍🏽 👍🏾 👍🏿
 
     private fun dp(value: Int) = (value * resources.displayMetrics.density).toInt()
 }
+```
